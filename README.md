@@ -4,9 +4,9 @@ Et markedsdashboard til at overvåge aktier, krypto, guld og sølv i én samlet 
 
 ## Demo
 
-<video src="./stock-dashboard/docs/demo.mp4" controls muted playsinline width="100%"></video>
+![Demo preview](./stock-dashboard/docs/demo-preview.gif)
 
-[Download/åbn demo-video (`demo.mp4`)](./stock-dashboard/docs/demo.mp4)
+[Se fuld demo-video (`demo.mp4`)](./stock-dashboard/docs/demo.mp4)
 
 ## Hvad projektet kan
 
@@ -54,10 +54,6 @@ Hvorfor: Genbrugbar logik bliver ikke kopieret rundt i komponenter.
 - `stock-dashboard/src/constants/`
 Konfiguration og default-data (assets, refresh-interval osv.).  
 Hvorfor: Faste værdier ligger ét sted og er nemme at justere.
-
-- `stock-dashboard/docs/demo.mp4`
-Projektvideoen.  
-Hvorfor: Demo ligger i repoet, så README kan vise den direkte.
 
 ## Kildemappe
 
