@@ -6,6 +6,8 @@ Et markedsdashboard til at overvåge aktier, krypto, guld og sølv i én samlet 
 
 ![Demo preview](./stock-dashboard/docs/demo-preview.gif)
 
+[Se fuld demo-video (`demo.mp4`)](./stock-dashboard/docs/demo.mp4)
+
 ## Hvad projektet kan
 
 - Personlig watchlist med `Follow`/`Unfollow`
