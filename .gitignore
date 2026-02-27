@@ -1,0 +1,7 @@
+# Keep repo clean: only track the app and root README
+/*
+!/.gitignore
+!/README.md
+!/package.json
+!/stock-dashboard/
+!/stock-dashboard/**

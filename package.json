@@ -1,0 +1,9 @@
+{
+  "name": "stock-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./stock-dashboard run dev",
+    "build": "npm --prefix ./stock-dashboard run build",
+    "preview": "npm --prefix ./stock-dashboard run preview"
+  }
+}
